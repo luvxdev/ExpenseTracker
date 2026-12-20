@@ -1,48 +1,110 @@
-
 # Expense Tracker
 
-## Project Overview
-Expense Tracker is a simple web application developed using Python, Flask and MySQL.
+A simple web-based expense management application built using **Python, Flask, MySQL, HTML, and CSS**.
 
-It allows users to add, view and delete daily expenses.
-
-## Technologies Used
-- Python
-- Flask
-- MySQL
-- HTML
-- CSS
-- Jupyter Notebook
+Expense Tracker helps users record, manage, and monitor their daily expenses through a clean and simple interface.
 
 ## Features
-1. Add new expenses.
-2. View expense history.
-3. Calculate total expenses.
-4. Delete expense records.
-5. Store data in MySQL database.
 
-## Database
-Database Name: expense_tracker
-Table Name: expenses
+- Add new expenses with title, amount, category, and date.
+- View all recorded expenses.
+- Calculate total expenses automatically.
+- Delete expense records.
+- Store expense data in a MySQL database.
+- Secure database configuration using environment variables.
 
-## How to Run
+## Technologies Used
 
-1. Install dependencies:
-   pip3 install -r requirements.txt
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Flask | Web framework |
+| MySQL | Database |
+| HTML | Page structure |
+| CSS | Styling |
+| Jupyter Notebook | Data analysis and experimentation |
 
-2. Import the database:
-   mysql -u root -p expense_tracker < expense_tracker.sql
+## Project Structure
 
-3. Configure MySQL password in app.py.
+```text
+ExpenseTracker/
+├── app.py
+├── requirements.txt
+├── .env
+├── .gitignore
+├── templates/
+│   └── index.html
+├── static/
+│   └── style.css
+└── notebooks/
+    └── expense_tracker.ipynb
+```
 
-4. Run:
-   python3 app.py
+## Installation and Setup
 
-5. Open:
-   http://127.0.0.1:5000
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/luvxdev/ExpenseTracker.git
+cd ExpenseTracker
+```
+
+### 2. Install dependencies
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+### 3. Create the MySQL database
+
+Open MySQL and execute:
+
+```sql
+CREATE DATABASE expense_tracker;
+
+USE expense_tracker;
+
+CREATE TABLE expenses (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(100),
+    amount DECIMAL(10,2),
+    category VARCHAR(50),
+    expense_date DATE
+);
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file in the project root:
+
+```env
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_mysql_password
+DB_NAME=expense_tracker
+```
+
+Replace `your_mysql_password` with your local MySQL password.
+
+**Important:** Never upload your `.env` file or database credentials to GitHub.
+
+### 5. Run the application
+
+```bash
+python3 app.py
+```
+
+Open your browser and visit:
+
+http://127.0.0.1:5000
 
 ## Developed By
-Luv
 
-## Project Type
+**Luv**
+
+B.Tech Computer Science Engineering  
 Academic Mini Project
+
+## License
+
+This project is available for educational and learning purposes.

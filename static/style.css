@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+h1 {
+    color: #263b5e;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777;
+}
+
+.summary {
+    background: #263b5e;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+
+.summary h2 {
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+.form-box, .records {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button {
+    background: #263b5e;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #405d89;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+th {
+    background: #f0f2f5;
+}
+
+.delete {
+    background: #dc3545;
+    padding: 7px 12px;
+}
+
+.empty {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+}
